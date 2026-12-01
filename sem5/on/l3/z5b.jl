@@ -1,3 +1,4 @@
+# Piotr Zieniewicz 283961
 using Printf
 
 f = x -> sin(x) - (x / 2)^2

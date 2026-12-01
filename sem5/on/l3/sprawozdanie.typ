@@ -5,13 +5,9 @@
 #set figure(numbering: none)
 
 #align(center)[
-  #text(size: 16pt, weight: "bold")[Metody wyznaczania miejsc zerowych]
-  #v(3pt)
-  #text(size: 10pt)[Sprawozdanie z zadań 2–6]
+  = Sprawozdanie do listy nr. 3 z kursu Obliczenia Naukowe
+  ==== Piotr Zieniewicz 283961
 ]
-#v(5pt)
-
-Obliczenia wykonano w języku Julia, głównie w arytmetyce `Float64`. W tabelach $r$ oznacza znalezione przybliżenie pierwiastka, `it` liczbę iteracji, a `err` kod zakończenia programu. Błąd bezwzględny liczono względem znanego pierwiastka.
 
 = Zadanie 2 — równanie $sin x - (x/2)^2 = 0$
 

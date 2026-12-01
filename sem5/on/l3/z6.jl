@@ -1,3 +1,4 @@
+# Piotr Zieniewicz 283961
 using Printf
 
 f = x -> (x - 1)^3 * cos(x)
