@@ -1,0 +1,4 @@
+p res sp ss dijkstra
+f ch9-1.1/inputs/Square-n/Square-n.19.0.gr results/Square-n/524288/single.ss
+g 524176 2093808 0 524176
+t 244.710404

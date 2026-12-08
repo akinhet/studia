@@ -1,0 +1,4 @@
+p res sp ss dijkstra
+f ch9-1.1/inputs/Random4-C/Random4-C.2.0.gr results/Random4-C/2/single.ss
+g 1048576 4194304 0 16
+t 408.102691
